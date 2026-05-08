@@ -1,0 +1,23 @@
+# ============================================================
+# requirements.txt — Personal Expense Tracker
+# ============================================================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Python version: >= 3.10 (required for pd.Timestamp type hints)
+# ============================================================
+
+# ── Core Data Stack ──────────────────────────────────────
+pandas
+numpy
+
+# ── Machine Learning ─────────────────────────────────────
+scikit-learn
+scipy
+
+# ── Dashboard & Visualization ────────────────────────────
+streamlit
+plotly
+
+# ── Utilities ────────────────────────────────────────────
+# (no additional utilities needed — stdlib covers the rest)

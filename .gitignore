@@ -1,0 +1,45 @@
+# ── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ── Virtual Environments ─────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# ── IDE / Editor ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Jupyter Notebooks ────────────────────────────────────
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ── Streamlit ────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Project Data (keep structure, not data files) ────────
+# Comment these out if you want to commit sample data
+data/raw/*.csv
+data/processed/*.csv
+
+# ── Outputs ──────────────────────────────────────────────
+# Keep outputs directory but not generated CSVs
+outputs/*.csv
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/

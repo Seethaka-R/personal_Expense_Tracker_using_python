@@ -228,6 +228,11 @@ python src/ml_engine.py
 | `screenshots/monthly_forecast.png` | Trend line + regression forecast point |
 | `screenshots/anomaly_scatter.png` | Anomaly map: normal vs flagged transactions |
 
+
+![](images/Dashboard_s1.png)
+![](images/Dashboard_s2.png)
+![](images/Dashboard_s3.png)
+
 ---
 
 ## Learning Outcomes
